@@ -1,9 +1,10 @@
-package es.uclm.esi.iso2.riego;
+package es.uclm.esi.iso2.riego.dominio;
 
 import java.time.LocalTime;
 
 /**
- * Lectura inmutable de los sensores de un invernadero. Valida los rangos en el constructor.
+ * Lectura inmutable de los sensores de un invernadero. Valida los rangos en el constructor
+ * (decisión D1) y lanza una {@link LecturaInvalidaException} si algún dato no es válido.
  */
 public final class LecturaInvernadero {
 
@@ -20,18 +21,20 @@ public final class LecturaInvernadero {
      * @param temperatura     temperatura ambiente en grados Celsius, en [-50, 60]
      * @param previsionLluvia true si hay previsión de lluvia en las próximas 24 horas
      * @param hora            hora del día de la lectura (no nula)
-     * @throws IllegalArgumentException si algún dato es nulo, NaN o está fuera de rango
+     * @throws HumedadFueraDeRangoException     si la humedad es NaN o está fuera de [0, 100]
+     * @throws TemperaturaFueraDeRangoException  si la temperatura es NaN o está fuera de [-50, 60]
+     * @throws HoraNulaException                 si la hora es nula
      */
-    public LecturaInvernadero(double humedadSuelo, double temperatura, boolean previsionLluvia, LocalTime hora) {
+    public LecturaInvernadero(double humedadSuelo, double temperatura, boolean previsionLluvia, LocalTime hora)
+            throws LecturaInvalidaException {
         if (Double.isNaN(humedadSuelo) || humedadSuelo < 0.0 || humedadSuelo > 100.0) {
-            throw new IllegalArgumentException("La humedad del suelo debe estar en [0, 100]: " + humedadSuelo);
+            throw new HumedadFueraDeRangoException(humedadSuelo);
         }
         if (Double.isNaN(temperatura) || temperatura < TEMPERATURA_MINIMA || temperatura > TEMPERATURA_MAXIMA) {
-            throw new IllegalArgumentException("La temperatura debe estar en ["
-                    + TEMPERATURA_MINIMA + ", " + TEMPERATURA_MAXIMA + "]: " + temperatura);
+            throw new TemperaturaFueraDeRangoException(temperatura);
         }
         if (hora == null) {
-            throw new IllegalArgumentException("La hora no puede ser nula");
+            throw new HoraNulaException();
         }
         this.humedadSuelo = humedadSuelo;
         this.temperatura = temperatura;

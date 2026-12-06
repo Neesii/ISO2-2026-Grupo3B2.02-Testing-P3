@@ -1,11 +1,18 @@
 package es.uclm.esi.iso2.riego;
 
-import java.time.LocalTime;
+import es.uclm.esi.iso2.riego.dominio.RiegoServiceImpl;
+import es.uclm.esi.iso2.riego.ui.AplicacionRiego;
+import es.uclm.esi.iso2.riego.ui.Consola;
+import es.uclm.esi.iso2.riego.ui.ConversorEntrada;
 
-public class Main {
+/** Arranque: crea las piezas y las conecta. Es la única clase que conoce todas las implementaciones. */
+public final class Main {
+
+    private Main() {
+    }
+
     public static void main(String[] args) {
-        IRiegoService service = new RiegoServiceImpl();
-        LecturaInvernadero ejemplo = new LecturaInvernadero(15.0, 30.0, false, LocalTime.of(9, 0));
-        System.out.println("Resultado: " + service.recomendar(ejemplo).getDescripcion());
+        Consola consola = new Consola(System.in, System.out);
+        new AplicacionRiego(consola, new RiegoServiceImpl(), new ConversorEntrada()).ejecutar();
     }
 }
