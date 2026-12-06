@@ -162,4 +162,4 @@ Ejemplos de lo que devuelve el programa con las decisiones anteriores, comprobad
 
 ## Uso de IA
 
-El Equipo 3 preparó el código y este README con ayuda de asistentes de IA (Claude, de Anthropic). Javier Gómez-Lobo, Marcos Díaz-Pavón e Inés Ballesteros revisaron y aprobaron cada punto de la sección *Decisiones de diseño*. Antes de publicarlo, el proyecto se compiló y se probó en la consola con los ejemplos de la tabla anterior.
+El Equipo 3 preparó el código y este README con ayuda de herramientas de IA. Javier Gómez-Lobo, Marcos Díaz-Pavón e Inés Ballesteros revisaron y aprobaron cada punto de la sección *Decisiones de diseño*. Antes de publicarlo, el proyecto se compiló y se probó en la consola con los ejemplos de la tabla anterior.
