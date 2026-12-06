@@ -4,7 +4,6 @@
 
 - **Asignatura:** Ingeniería del Software II (curso 2026/27) — UCLM · Grupo `3B2.02`
 - **Paso 1 (Implementación Maven en `develop` bajo principios SOLID):** Realizado por **Pareja 3**.
-- **Enunciado:** [`docs/enunciado/T2_ESP_2026-27v1.1.pdf`](docs/enunciado/T2_ESP_2026-27v1.1.pdf) (apartado ET.02.04).
 
 ## Descripción del Problema
 
