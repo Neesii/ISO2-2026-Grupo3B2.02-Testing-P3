@@ -1,0 +1,4 @@
+# Los scripts de shell necesitan LF para funcionar en Git Bash, Linux y macOS
+mvnw text eol=lf
+*.sh text eol=lf
+*.cmd text eol=crlf

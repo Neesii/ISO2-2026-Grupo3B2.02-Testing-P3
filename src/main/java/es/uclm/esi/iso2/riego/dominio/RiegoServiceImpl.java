@@ -1,9 +1,10 @@
-package es.uclm.esi.iso2.riego;
+package es.uclm.esi.iso2.riego.dominio;
 
 import java.time.LocalTime;
 
 /**
- * Implementación de las reglas de riego. Las reglas se evalúan por orden de prioridad (ver DECISIONS.md).
+ * Implementación de las reglas de riego del enunciado (ET.02.04). El orden de evaluación
+ * está justificado en la decisión D5 del README.
  */
 public class RiegoServiceImpl implements IRiegoService {
 
@@ -24,13 +25,26 @@ public class RiegoServiceImpl implements IRiegoService {
         double humedad = lectura.getHumedadSuelo();
         double temperatura = lectura.getTemperatura();
         boolean lluvia = lectura.isPrevisionLluvia();
+        boolean insolacion = esFranjaMaximaInsolacion(lectura.getHora());
 
+        // 1. Drenaje de Emergencia: no es un riego, así que la franja horaria no lo pospone.
         if (humedad > HUMEDAD_ALTA && temperatura < TEMPERATURA_HELADA) {
             return RecomendacionRiego.DRENAJE_EMERGENCIA;
         }
-        if (esFranjaMaximaInsolacion(lectura.getHora())) {
-            return humedad < HUMEDAD_CRITICA ? RecomendacionRiego.RIEGO_CRITICO : RecomendacionRiego.POSPONER_RIEGO;
+        // 2. Riego Crítico: en la franja de insolación, con humedad < 10 %, aunque se prevea lluvia.
+        if (insolacion && humedad < HUMEDAD_CRITICA) {
+            return RecomendacionRiego.RIEGO_CRITICO;
         }
+        // 3. Reglas de humedad, temperatura y lluvia.
+        RecomendacionRiego recomendacion = recomendarSegunClima(humedad, temperatura, lluvia);
+        // 4. En la franja de insolación se pospone cualquier riego; lo que no es riego se queda igual.
+        if (insolacion && recomendacion.esRiego()) {
+            return RecomendacionRiego.POSPONER_RIEGO;
+        }
+        return recomendacion;
+    }
+
+    private RecomendacionRiego recomendarSegunClima(double humedad, double temperatura, boolean lluvia) {
         if (humedad < HUMEDAD_MEDIA && lluvia) {
             return RecomendacionRiego.NO_REGAR;
         }
