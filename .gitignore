@@ -1,5 +1,4 @@
 # Compilación de Maven (en la rama hotfix, el Paso 3 sí versiona target/ con los informes)
-target/
 .idea/
 *.iml
 .vscode/

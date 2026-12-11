@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="es"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>Consola.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">ISO2 2026 · Grupo 3B2.02 · Testing · Problema 3 (riego de invernaderos)</a> &gt; <a href="index.source.html" class="el_package">es.uclm.esi.iso2.riego.ui</a> &gt; <span class="el_source">Consola.java</span></div><h1>Consola.java</h1><pre class="source lang-java linenums">package es.uclm.esi.iso2.riego.ui;
+
+import java.io.InputStream;
+import java.io.PrintStream;
+import java.util.Objects;
+import java.util.Scanner;
+
+/**
+ * Componente de entrada y salida por línea de comandos: lee del teclado y escribe en pantalla.
+ *
+ * &lt;p&gt;Recibe los flujos por constructor para que se pueda usar con un texto preparado
+ * y una salida en memoria, sin teclado real.&lt;/p&gt;
+ */
+public class Consola {
+
+    private final Scanner lector;
+    private final PrintStream pantalla;
+
+    /**
+     * @param teclado  flujo de entrada (normalmente {@code System.in})
+     * @param pantalla flujo de salida (normalmente {@code System.out})
+     */
+<span class="fc" id="L23">    public Consola(InputStream teclado, PrintStream pantalla) {</span>
+<span class="fc" id="L24">        this.lector = new Scanner(Objects.requireNonNull(teclado, &quot;teclado&quot;));</span>
+<span class="fc" id="L25">        this.pantalla = Objects.requireNonNull(pantalla, &quot;pantalla&quot;);</span>
+<span class="fc" id="L26">    }</span>
+
+    /**
+     * Muestra un mensaje y lee la línea que escribe el usuario.
+     *
+     * @param mensaje texto que se muestra antes de leer
+     * @return la línea leída, sin espacios al principio ni al final
+     * @throws EntradaFinalizadaException si ya no hay más entrada (fin de fichero o Ctrl+Z / Ctrl+D)
+     */
+    public String leerLinea(String mensaje) {
+<span class="fc" id="L36">        pantalla.print(mensaje);</span>
+<span class="fc" id="L37">        pantalla.flush();</span>
+<span class="fc bfc" id="L38" title="All 2 branches covered.">        if (!lector.hasNextLine()) {</span>
+<span class="fc" id="L39">            throw new EntradaFinalizadaException();</span>
+        }
+<span class="fc" id="L41">        return lector.nextLine().trim();</span>
+    }
+
+    /**
+     * Escribe una línea en pantalla.
+     *
+     * @param texto texto que se escribe
+     */
+    public void escribir(String texto) {
+<span class="fc" id="L50">        pantalla.println(texto);</span>
+<span class="fc" id="L51">    }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.11.202310140853</span></div></body></html>

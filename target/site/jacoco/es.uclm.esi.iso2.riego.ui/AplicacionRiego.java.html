@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="es"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>AplicacionRiego.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">ISO2 2026 · Grupo 3B2.02 · Testing · Problema 3 (riego de invernaderos)</a> &gt; <a href="index.source.html" class="el_package">es.uclm.esi.iso2.riego.ui</a> &gt; <span class="el_source">AplicacionRiego.java</span></div><h1>AplicacionRiego.java</h1><pre class="source lang-java linenums">package es.uclm.esi.iso2.riego.ui;
+
+import java.time.LocalTime;
+import java.util.Objects;
+
+import es.uclm.esi.iso2.riego.dominio.IRiegoService;
+import es.uclm.esi.iso2.riego.dominio.LecturaInvalidaException;
+import es.uclm.esi.iso2.riego.dominio.LecturaInvernadero;
+import es.uclm.esi.iso2.riego.dominio.RecomendacionRiego;
+
+/**
+ * Diálogo con el usuario: pide los datos de los sensores, muestra la recomendación y pregunta
+ * si quiere otra. Solo coordina; las reglas las aplica {@link IRiegoService}.
+ */
+public class AplicacionRiego {
+
+    private final Consola consola;
+    private final IRiegoService servicio;
+    private final ConversorEntrada conversor;
+
+<span class="fc" id="L21">    public AplicacionRiego(Consola consola, IRiegoService servicio, ConversorEntrada conversor) {</span>
+<span class="fc" id="L22">        this.consola = Objects.requireNonNull(consola, &quot;consola&quot;);</span>
+<span class="fc" id="L23">        this.servicio = Objects.requireNonNull(servicio, &quot;servicio&quot;);</span>
+<span class="fc" id="L24">        this.conversor = Objects.requireNonNull(conversor, &quot;conversor&quot;);</span>
+<span class="fc" id="L25">    }</span>
+
+    /**
+     * Ejecuta el programa hasta que el usuario no quiere más recomendaciones o se acaba la entrada.
+     * Los mensajes van sin tildes para que se lean bien en cualquier consola de Windows (decisión D9).
+     */
+    public void ejecutar() {
+<span class="fc" id="L32">        consola.escribir(&quot;=== Riego de invernaderos - Recomendacion del ciclo de riego ===&quot;);</span>
+        try {
+            do {
+<span class="fc" id="L35">                recomendarUnaVez();</span>
+<span class="fc bfc" id="L36" title="All 2 branches covered.">            } while (pedirSiNo(&quot;Otra recomendacion? (s/n): &quot;));</span>
+<span class="fc" id="L37">        } catch (EntradaFinalizadaException e) {</span>
+<span class="fc" id="L38">            consola.escribir(&quot;&quot;);</span>
+<span class="fc" id="L39">        }</span>
+<span class="fc" id="L40">        consola.escribir(&quot;Hasta pronto!&quot;);</span>
+<span class="fc" id="L41">    }</span>
+
+    private void recomendarUnaVez() {
+<span class="fc" id="L44">        double humedad = pedirNumero(&quot;Humedad del suelo (%): &quot;);</span>
+<span class="fc" id="L45">        double temperatura = pedirNumero(&quot;Temperatura ambiente (C): &quot;);</span>
+<span class="fc" id="L46">        boolean lluvia = pedirSiNo(&quot;Hay prevision de lluvia en las proximas 24 h? (s/n): &quot;);</span>
+<span class="fc" id="L47">        LocalTime hora = pedirHora(&quot;Hora (&quot; + ConversorEntrada.PATRON_HORA + &quot;): &quot;);</span>
+        try {
+<span class="fc" id="L49">            LecturaInvernadero lectura = new LecturaInvernadero(humedad, temperatura, lluvia, hora);</span>
+<span class="fc" id="L50">            RecomendacionRiego recomendacion = servicio.recomendar(lectura);</span>
+<span class="fc" id="L51">            consola.escribir(&quot;Recomendacion: &quot; + recomendacion.getDescripcion());</span>
+<span class="fc" id="L52">        } catch (LecturaInvalidaException e) {</span>
+<span class="fc" id="L53">            consola.escribir(&quot;No se puede recomendar: &quot; + e.getMessage());</span>
+<span class="fc" id="L54">        }</span>
+<span class="fc" id="L55">    }</span>
+
+    private double pedirNumero(String mensaje) {
+        while (true) {
+            try {
+<span class="fc" id="L60">                return conversor.convertirNumero(consola.leerLinea(mensaje));</span>
+<span class="fc" id="L61">            } catch (FormatoInvalidoException e) {</span>
+<span class="fc" id="L62">                consola.escribir(e.getMessage());</span>
+<span class="fc" id="L63">            }</span>
+        }
+    }
+
+    private boolean pedirSiNo(String mensaje) {
+        while (true) {
+            try {
+<span class="fc" id="L70">                return conversor.convertirSiNo(consola.leerLinea(mensaje));</span>
+<span class="fc" id="L71">            } catch (FormatoInvalidoException e) {</span>
+<span class="fc" id="L72">                consola.escribir(e.getMessage());</span>
+<span class="fc" id="L73">            }</span>
+        }
+    }
+
+    private LocalTime pedirHora(String mensaje) {
+        while (true) {
+            try {
+<span class="fc" id="L80">                return conversor.convertirHora(consola.leerLinea(mensaje));</span>
+<span class="fc" id="L81">            } catch (FormatoInvalidoException e) {</span>
+<span class="fc" id="L82">                consola.escribir(e.getMessage());</span>
+<span class="fc" id="L83">            }</span>
+        }
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.11.202310140853</span></div></body></html>
