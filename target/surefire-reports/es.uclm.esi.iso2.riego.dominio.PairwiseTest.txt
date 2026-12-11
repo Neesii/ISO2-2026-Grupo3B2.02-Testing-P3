@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: es.uclm.esi.iso2.riego.dominio.PairwiseTest
 -------------------------------------------------------------------------------
-Tests run: 32, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.044 s -- in es.uclm.esi.iso2.riego.dominio.PairwiseTest
+Tests run: 32, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.033 s -- in es.uclm.esi.iso2.riego.dominio.PairwiseTest
