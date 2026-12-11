@@ -1,0 +1,6 @@
+# Modelo PICT del conjunto de trabajo del Problema 3 (apartado 7 del PDF).
+# Uso: pict riego.pict   (PICT: https://github.com/microsoft/pict/releases)
+Humedad:     9.9, 10, 19.9, 20, 39.9, 40, 60, 60.1
+Temperatura: 4.9, 5, 25, 25.1
+Lluvia:      Si, No
+Hora:        11:59, 12:00, 15:59, 16:00
