@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.579" tests="256" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Proyectos\ISO2-2026-Grupo3B2.02-Testing-P3\target\test-classes;C:\Proyectos\ISO2-2026-Grupo3B2.02-Testing-P3\target\classes;C:\Users\Pedro De La Fuente\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\Pedro De La Fuente\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\Pedro De La Fuente\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Pedro De La Fuente\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\Pedro De La Fuente\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Pedro De La Fuente\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\Pedro De La Fuente\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\Pedro De La Fuente\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Europe/Madrid"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="ES"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.21.9-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\Pedro De La Fuente\AppData\Local\Temp\surefire6297831031989107936\surefirebooter-20261211201849403_3.jar C:\Users\Pedro De La Fuente\AppData\Local\Temp\surefire6297831031989107936 2026-12-11T20-18-49_131-jvmRun1 surefire-20261211201849403_1tmp surefire_0-20261211201849403_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Proyectos\ISO2-2026-Grupo3B2.02-Testing-P3\target\test-classes;C:\Proyectos\ISO2-2026-Grupo3B2.02-Testing-P3\target\classes;C:\Users\Pedro De La Fuente\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\Pedro De La Fuente\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\Pedro De La Fuente\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Pedro De La Fuente\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\Pedro De La Fuente\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Pedro De La Fuente\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\Pedro De La Fuente\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\Pedro De La Fuente\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Pedro De La Fuente"/>
+    <property name="user.language" value="es"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-10-20"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.21.9-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Proyectos\ISO2-2026-Grupo3B2.02-Testing-P3"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Pedro De La Fuente\AppData\Local\Temp\surefire6297831031989107936\surefirebooter-20261211201849403_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.21+9"/>
+    <property name="user.name" value="Pedro De La Fuente"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-17.0.21+9"/>
+    <property name="localRepository" value="C:\Users\Pedro De La Fuente\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\PEDROD~1\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.21"/>
+    <property name="user.dir" value="C:\Proyectos\ISO2-2026-Grupo3B2.02-Testing-P3"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.21.9-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-17.0.21.9-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\GitHub CLI\;C:\Program Files\Git\cmd;C:\apache-maven-3.10.0\bin;C:\Users\Pedro De La Fuente\AppData\Local\Microsoft\WindowsApps;C:\Users\Pedro De La Fuente\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Pedro De La Fuente\.dotnet\tools;C:\Users\Pedro De La Fuente\AppData\Local\Programs\Ollama;C:\Users\Pedro De La Fuente\AppData\Local\GitHubDesktop\bin;C:\Users\Pedro De La Fuente\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\Pedro De La Fuente\.local\bin;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="17.0.21+9"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-001" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.099"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-002" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.003"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-003" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-004" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-005" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-006" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-007" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-008" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-009" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-010" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-011" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-012" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-013" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-014" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-015" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-016" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-017" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-018" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-019" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-020" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-021" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-022" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-023" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-024" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-025" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-026" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-027" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-028" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.004"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-029" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-030" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-031" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-032" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-033" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-034" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-035" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-036" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-037" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-038" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-039" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-040" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-041" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-042" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-043" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-044" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-045" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-046" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-047" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-048" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-049" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-050" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-051" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-052" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-053" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-054" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-055" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-056" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-057" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-058" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-059" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-060" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-061" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-062" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-063" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-064" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-065" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-066" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-067" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-068" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-069" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-070" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-071" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-072" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-073" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-074" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-075" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-076" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-077" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-078" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-079" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-080" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-081" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-082" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-083" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-084" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-085" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-086" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-087" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-088" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-089" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-090" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-091" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-092" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-093" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-094" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-095" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-096" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-097" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-098" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-099" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-100" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-101" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-102" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-103" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-104" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-105" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-106" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-107" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-108" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-109" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-110" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-111" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-112" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-113" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-114" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-115" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-116" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-117" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-118" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-119" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-120" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-121" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-122" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-123" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-124" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-125" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-126" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-127" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-128" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-129" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-130" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-131" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-132" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-133" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-134" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-135" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-136" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-137" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-138" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-139" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-140" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-141" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-142" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-143" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-144" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-145" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-146" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-147" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-148" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-149" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-150" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-151" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-152" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-153" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-154" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-155" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-156" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-157" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-158" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-159" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.006"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-160" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-161" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-162" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-163" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.002"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-164" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-165" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-166" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-167" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-168" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-169" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-170" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-171" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-172" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-173" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-174" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-175" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-176" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-177" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-178" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-179" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-180" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-181" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-182" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-183" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-184" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-185" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-186" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-187" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-188" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-189" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-190" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-191" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-192" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-193" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-194" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-195" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-196" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-197" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-198" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-199" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-200" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-201" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-202" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-203" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-204" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-205" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-206" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-207" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-208" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-209" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-210" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-211" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-212" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-213" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-214" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-215" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-216" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-217" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-218" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-219" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-220" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-221" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-222" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-223" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-224" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-225" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-226" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-227" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-228" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-229" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-230" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-231" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-232" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-233" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-234" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-235" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-236" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-237" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-238" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-239" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-240" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-241" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-242" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-243" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-244" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-245" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-246" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-247" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-248" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-249" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-250" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-251" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-252" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-253" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-254" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-255" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.0"/>
+  <testcase name="combinatoria(String, double, double, boolean, LocalTime, String) CB-256" classname="es.uclm.esi.iso2.riego.dominio.CombinatoriaTest" time="0.001"/>
+</testsuite>

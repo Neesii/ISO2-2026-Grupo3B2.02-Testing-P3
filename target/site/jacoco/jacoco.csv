@@ -1,0 +1,14 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 3 (riego de invernaderos),es.uclm.esi.iso2.riego.dominio,RecomendacionRiego,0,76,0,0,0,14,0,4,0,4
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 3 (riego de invernaderos),es.uclm.esi.iso2.riego.dominio,LecturaInvalidaException,0,4,0,0,0,2,0,1,0,1
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 3 (riego de invernaderos),es.uclm.esi.iso2.riego.dominio,HumedadFueraDeRangoException,0,5,0,0,0,2,0,1,0,1
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 3 (riego de invernaderos),es.uclm.esi.iso2.riego.dominio,LecturaInvernadero,0,65,0,14,0,16,0,12,0,5
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 3 (riego de invernaderos),es.uclm.esi.iso2.riego.dominio,HoraNulaException,0,4,0,0,0,2,0,1,0,1
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 3 (riego de invernaderos),es.uclm.esi.iso2.riego.dominio,RiegoServiceImpl,0,106,0,30,0,26,0,20,0,5
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 3 (riego de invernaderos),es.uclm.esi.iso2.riego.dominio,TemperaturaFueraDeRangoException,0,5,0,0,0,2,0,1,0,1
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 3 (riego de invernaderos),es.uclm.esi.iso2.riego,Main,0,18,0,0,0,3,0,1,0,1
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 3 (riego de invernaderos),es.uclm.esi.iso2.riego.ui,AplicacionRiego,0,131,0,2,0,36,0,7,0,6
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 3 (riego de invernaderos),es.uclm.esi.iso2.riego.ui,Consola,0,43,0,2,0,11,0,4,0,3
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 3 (riego de invernaderos),es.uclm.esi.iso2.riego.ui,EntradaFinalizadaException,0,4,0,0,0,2,0,1,0,1
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 3 (riego de invernaderos),es.uclm.esi.iso2.riego.ui,ConversorEntrada,0,86,0,15,0,19,0,13,0,5
+ISO2 2026 · Grupo 3B2.02 · Testing · Problema 3 (riego de invernaderos),es.uclm.esi.iso2.riego.ui,FormatoInvalidoException,0,4,0,0,0,2,0,1,0,1

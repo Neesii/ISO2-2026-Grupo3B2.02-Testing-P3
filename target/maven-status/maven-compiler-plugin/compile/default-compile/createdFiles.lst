@@ -1,0 +1,14 @@
+es\uclm\esi\iso2\riego\dominio\TemperaturaFueraDeRangoException.class
+es\uclm\esi\iso2\riego\ui\ConversorEntrada.class
+es\uclm\esi\iso2\riego\dominio\LecturaInvalidaException.class
+es\uclm\esi\iso2\riego\ui\EntradaFinalizadaException.class
+es\uclm\esi\iso2\riego\dominio\HumedadFueraDeRangoException.class
+es\uclm\esi\iso2\riego\ui\FormatoInvalidoException.class
+es\uclm\esi\iso2\riego\dominio\RecomendacionRiego.class
+es\uclm\esi\iso2\riego\ui\AplicacionRiego.class
+es\uclm\esi\iso2\riego\dominio\LecturaInvernadero.class
+es\uclm\esi\iso2\riego\dominio\IRiegoService.class
+es\uclm\esi\iso2\riego\dominio\HoraNulaException.class
+es\uclm\esi\iso2\riego\ui\Consola.class
+es\uclm\esi\iso2\riego\dominio\RiegoServiceImpl.class
+es\uclm\esi\iso2\riego\Main.class
